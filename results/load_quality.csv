@@ -1,0 +1,11 @@
+home,consumption channel,observed minutes,missing minutes,incomplete hours,meter boundary,annual demand kWh,reconstructed kWh,reconstructed demand %,held-out hours,held-out MAE kWh/h,roof limit kWp,fixed roof PV kWp
+H1,Usage (kW),469149,57891,974,Net connection; gross end use unverified,4964.99931064,779.346700554,15.6968138723,336,0.167632421001,10,9
+H2,Usage (kW),525600,1440,24,Usage treated as end use; boundary unverified,12092.5878124,27.4050757723,0.226627056155,336,0.793568466488,50,30
+H3,Usage (kW),508507,18533,332,Usage treated as end use; boundary unverified,8885.46925342,73.1957409287,0.823768996786,336,1.31051779683,5,3
+H4,Usage (kW),525601,1439,24,Usage treated as end use; boundary unverified,7315.49154427,14.3441900973,0.19607964838,336,0.463516059185,35,18
+H5,Usage (kW),444391,82649,5811,Usage treated as end use; boundary unverified,4124.03606524,493.911589323,11.9764129486,240,0.145824091887,15,12
+H6,Usage (kW),525600,1440,24,Net connection; gross end use unverified,15912.794068,29.9865358275,0.18844293277,336,0.878088280539,15,15
+H7,Usage (kW),358491,168549,5134,Usage treated as end use; boundary unverified,7413.77015719,2384.06224424,32.1572181723,208,0.629778816462,10,9
+H8,Usage (kW),513348,13692,239,Net connection; gross end use unverified,14485.6113672,465.938020522,3.21655751152,336,0.531084047815,30,30
+H9,Usage (kW),517986,9054,151,Net connection; gross end use unverified,7851.4690011,137.074012936,1.74583906421,336,0.645097119869,25,21
+H10,Usage_kW,463680,63360,1056,Usage treated as end use; boundary unverified,2548.09359135,239.727848149,9.40812570476,336,0.109331297656,0,0
